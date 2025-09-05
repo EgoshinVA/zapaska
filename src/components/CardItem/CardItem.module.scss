@@ -1,0 +1,251 @@
+@import './../../styles/variables.css';
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 340px;
+}
+
+.photoBlock {
+  position: relative;
+  display: flex;
+  min-height: 268px;
+}
+
+.certificates {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+
+  padding: 0 10px 10px;
+}
+
+.imageList {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+
+  margin: 0;
+  padding: 0;
+
+  list-style-type: none;
+}
+
+.certificateImage {
+  position: relative;
+  width: 36px;
+  height: 36px;
+}
+
+.certificateImage::before {
+  content: "";
+
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+
+  background-color: var(--color-secondary);
+}
+
+.certificateImg {
+  position: relative;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  object-fit: contain;
+}
+
+.tireImage {
+  position: absolute;
+  z-index: 1;
+  left: 115px;
+
+  width: auto;
+  height: 100%;
+}
+
+.infoBlock {
+  box-sizing: border-box;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: var(--color-secondary);
+}
+
+.title {
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.gradeBlock {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.star {
+  width: 16px;
+  height: 16px;
+}
+
+.reviews {
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+.typeBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  margin: 0 0 24px;
+  padding: 0;
+
+  list-style-type: none;
+}
+
+.typeItem {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  height: 30px;
+}
+
+.typeImage {
+  width: 20px;
+  height: 20px;
+}
+
+.typeTitle {
+  font-size: 15px;
+}
+
+.priceBlock {
+  margin: 0 0 12px;
+}
+
+.oldPrice {
+  margin: 0;
+  font-size: 20px;
+  color: var(--color-grey);
+  text-decoration: line-through;
+}
+
+.currPrice {
+  margin: 0;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.cartBlock {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+
+  height: 44px;
+  margin: 12px 0;
+}
+
+.heartButton {
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+
+  background: none;
+}
+
+.heartIcon {
+  width: 100%;
+  height: 100%;
+}
+
+.quickBuyButton {
+  cursor: pointer;
+
+  width: 100%;
+  height: 44px;
+  border: 1px solid var(--color-grey);
+  border-radius: 10px;
+
+  font-size: 15px;
+
+  background: none;
+}
+
+@media screen and (width <= 1280px) {
+  .card {
+    min-width: 300px;
+  }
+
+  .photoBlock {
+    min-height: 249px;
+  }
+
+  .tireImage {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media screen and (width <= 1024px) {
+  .typeBlock {
+    margin-bottom: 20px;
+  }
+}
+
+@media screen and (width <= 768px) {
+  .card {
+    min-width: 229px;
+  }
+
+  .photoBlock {
+    min-height: 205px;
+  }
+
+  .infoBlock {
+    padding: 10px;
+  }
+
+  .title {
+    font-size: 14px;
+  }
+}
+
+@media screen and (width <= 480px) {
+  .card {
+    min-width: 212px;
+  }
+
+  .photoBlock {
+    min-height: 197px;
+  }
+}
+
+@media screen and (width <= 320px) {
+  .card {
+    min-width: 100%;
+  }
+
+  .photoBlock {
+    min-height: 222px;
+  }
+}

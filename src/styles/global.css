@@ -1,0 +1,7 @@
+@import './variables.css';
+
+body {
+    overflow: hidden;
+    font-family: 'IBM Plex Sans', serif;
+    color: var(--color-text);
+}
